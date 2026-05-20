@@ -1,0 +1,19 @@
+# Environnement Python
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
